@@ -12,7 +12,7 @@ npm install
 npm run dev
 ```
 
-Then open the local URL Vite prints (usually http://localhost:5173).
+Then open the local URL Vite prints (usually http://localhost:5173) or in github pages https://tsuryap.github.io/case_study/
 
 ## Project structure
 
